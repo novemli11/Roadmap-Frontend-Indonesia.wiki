@@ -1,0 +1,1 @@
+Selain sumber yang saya buat ini, Anda juga bisa mencari tutorial HTML lebih lanjut di platform pembelajaran seperti **[Udemy](https://www.udemy.com/id/)**, **[Coursera](https://www.coursera.org/)**, atau **[FreeCodeCamp](https://www.freecodecamp.org/)**. Pastikan untuk berlatih secara aktif dengan membuat proyek-proyek kecil untuk memperkuat pemahaman Anda. Selamat belajar!
