@@ -3,7 +3,7 @@ Tentu! Berikut adalah roadmap untuk mempelajari HTML dalam waktu 2 minggu besert
 ## Minggu 1: Dasar-dasar HTML
 
 ### Hari 1-3: Pengenalan HTML
-- Pengertian dan Peran HTML dalam Web Development
+- [Pengertian dan Peran HTML dalam Web Development](https://github.com/novemli11/Roadmap-Frontend-Indonesia/wiki/Pengenalan-HTML)
 - Struktur Dasar Dokumen HTML
 - Elemen Dasar HTML: `<html>`, `<head>`, `<title>`, `<body>`
 
