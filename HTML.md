@@ -1,12 +1,12 @@
 # Dasar HTML
 
 
-### Minggu 1: Dasar-dasar HTML
+**## Minggu 1: Dasar-dasar HTML**
 
 #### Hari 1-3: Pengenalan HTML
-- [Pengertian dan Peran HTML dalam Web Development](https://github.com/novemli11/Roadmap-Frontend-Indonesia/issues/2#issue-2313156001)
-- [Struktur Dasar Dokumen HTML](https://github.com/novemli11/Roadmap-Frontend-Indonesia/issues/3#issue-2313160979)
-- [Elemen Dasar HTML: `<html>`, `<head>`, `<title>`, `<body>`](https://github.com/novemli11/Roadmap-Frontend-Indonesia/issues/4#issue-2313166864)
+## - Pengertian dan Peran HTML dalam Web Development
+## - [Struktur Dasar Dokumen HTML](https://github.com/novemli11/Roadmap-Frontend-Indonesia/issues/3#issue-2313160979)
+## - [Elemen Dasar HTML: `<html>`, `<head>`, `<title>`, `<body>`](https://github.com/novemli11/Roadmap-Frontend-Indonesia/issues/4#issue-2313166864)
 
 
 #### Hari 4-6: Elemen Dasar HTML
