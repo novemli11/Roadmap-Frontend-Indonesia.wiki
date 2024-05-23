@@ -1,10 +1,33 @@
-Welcome to the Roadmap-Frontend-Indonesia wiki!
-
-# HTML Dasar
-
-HTML (Hypertext Markup Language) adalah bahasa markup yang digunakan untuk membuat struktur dan mengatur konten sebuah halaman web. Pengertian dan peran HTML dalam pengembangan web sangatlah penting karena HTML merupakan tulang punggung dari sebuah situs web. Berikut adalah penjelasan lebih lanjut mengenai pengertian dan peran HTML dalam pengembangan web:
+Tentu! Berikut adalah roadmap untuk mempelajari HTML dalam waktu 2 minggu beserta sumber belajar berbahasa Indonesia dari internet atau YouTube:
 
 ## Minggu 1: Dasar-dasar HTML
 
-#### Hari 1-3: Pengenalan HTML
-- ##### [Pengertian dan Peran HTML dalam Web development](https://github.com/novemli11/Roadmap-Frontend-Indonesia/wiki/Pengertian-dan-Peran-HTML-dalam-Web-Development)
+### Hari 1-3: Pengenalan HTML
+- Pengertian dan Peran HTML dalam Web Development
+- Struktur Dasar Dokumen HTML
+- Elemen Dasar HTML: `<html>`, `<head>`, `<title>`, `<body>`
+
+
+### Hari 4-6: Elemen Dasar HTML
+- Heading, Paragraph, dan Formatting Elements
+- Link dan Anchor Tag
+- Gambar dan Image Tag
+
+
+### Hari 7-9: List, Table, dan Form
+- Menggunakan Unordered List (ul) dan Ordered List (ol)
+- Membuat dan Mendesain Tabel dengan HTML
+- Membuat Formulir sederhana dengan HTML
+
+
+
+## Minggu 2: HTML Lanjutan dan Proyek Kecil
+
+### Hari 10-12: Multimedia dan Semantik HTML
+- Menyisipkan Audio dan Video
+- Menggunakan Tag Semantik HTML (header, nav, section, article, footer)
+
+
+### Hari 13-14: Proyek Kecil dan Review
+- Buatlah sebuah halaman web sederhana menggunakan semua yang telah dipelajari.
+- Review materi-materi yang telah dipelajari selama dua minggu.
