@@ -4,7 +4,7 @@ Berikut adalah roadmap untuk mempelajari HTML dalam waktu 2 minggu:
 ### [Hari 1-3: Pengenalan HTML](https://github.com/novemli11/Roadmap-Frontend-Indonesia/wiki/Hari-1%E2%80%903:Pengenalan-HTML)
 - **[Pengertian dan Peran HTML dalam Web development](https://github.com/novemli11/Roadmap-Frontend-Indonesia/wiki/Hari-1%E2%80%903:Pengenalan-HTML#1-pengertian-dan-peran-html-dalam-web-development)**
 - **[Struktur Dasar Dokumen HTML](https://github.com/novemli11/Roadmap-Frontend-Indonesia/wiki/Hari-1%E2%80%903:Pengenalan-HTML#2-struktur-dasar-dokumen-html)**
-- **Elemen Dasar HTML: `<html>`, `<head>`, `<title>`, `<body>`**
+- **[Elemen Dasar HTML](https://github.com/novemli11/Roadmap-Frontend-Indonesia/wiki/Hari-1%E2%80%903:Pengenalan-HTML#3-elemen-dasar-html-html-head-title-body)**
 
 
 ### Hari 4-6: Elemen Dasar HTML
