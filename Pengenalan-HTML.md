@@ -16,7 +16,7 @@ HTML adalah singkatan dari Hypertext Markup Language.
 
 4. **Interaktivitas:** Meskipun HTML sendiri tidak memiliki kemampuan untuk membuat aplikasi web interaktif, namun HTML bekerja sama dengan CSS dan JavaScript untuk menciptakan elemen-elemen interaktif seperti formulir, tombol, dan widget lainnya.
 
-5. **Kompatibilitas: ** HTML adalah standar yang diakui secara luas di seluruh web, yang berarti halaman web yang ditulis dengan HTML akan dapat diakses oleh berbagai perangkat dan browser yang berbeda.
+5. **Kompatibilitas:** HTML adalah standar yang diakui secara luas di seluruh web, yang berarti halaman web yang ditulis dengan HTML akan dapat diakses oleh berbagai perangkat dan browser yang berbeda.
 
 6. **SEO (Search Engine Optimization):** Struktur yang jelas dan terstruktur dalam HTML membantu mesin pencari untuk memahami konten sebuah halaman web, yang dapat meningkatkan peringkat halaman tersebut dalam hasil pencarian.
 
