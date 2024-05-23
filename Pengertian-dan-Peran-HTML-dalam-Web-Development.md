@@ -1,8 +1,7 @@
 HTML (Hypertext Markup Language) adalah bahasa markup yang digunakan untuk membuat struktur dan mengatur konten sebuah halaman web. Pengertian dan peran HTML dalam pengembangan web sangatlah penting karena HTML merupakan tulang punggung dari sebuah situs web. Berikut adalah penjelasan lebih lanjut mengenai pengertian dan peran HTML dalam pengembangan web:
 
 ### Pengertian HTML:
-
-HTML adalah singkatan dari Hypertext Markup Language.
+- HTML adalah singkatan dari Hypertext Markup Language.
 - Hypertext merujuk pada teks yang memiliki tautan atau hyperlink, yang memungkinkan pengguna untuk berpindah antara dokumen atau bagian dokumen.
 - Markup Language adalah bahasa yang digunakan untuk menambahkan struktur dan format pada teks. Dalam konteks HTML, markup mengacu pada tag-tag atau elemen-elemen yang digunakan untuk menentukan bagaimana sebuah dokumen web akan ditampilkan.
 
