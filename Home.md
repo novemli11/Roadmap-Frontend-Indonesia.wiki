@@ -1,5 +1,4 @@
-Tentu! Berikut adalah roadmap untuk mempelajari HTML dalam waktu 2 minggu beserta sumber belajar berbahasa Indonesia dari internet atau YouTube:
-
+Berikut adalah roadmap untuk mempelajari HTML dalam waktu 2 minggu:
 ## Minggu 1: Dasar-dasar HTML
 
 ### Hari 1-3: Pengenalan HTML
