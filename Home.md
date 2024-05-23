@@ -7,6 +7,6 @@ HTML (Hypertext Markup Language) adalah bahasa markup yang digunakan untuk membu
 ## Minggu 1: Dasar-dasar HTML
 
 #### Hari 1-3: Pengenalan HTML
-- ##### Pengertian dan Peran HTML dalam Web Development
+- ##### [Pengertian dan Peran HTML dalam Web development](https://github.com/novemli11/Roadmap-Frontend-Indonesia/wiki/Pengertian-dan-Peran-HTML-dalam-Web-Development)
 - ##### Struktur Dasar Dokumen HTML
 - ##### Elemen Dasar HTML: `<html>`, `<head>`, `<title>`, `<body>`
