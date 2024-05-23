@@ -1,3 +1,5 @@
+# 1. Pengertian dan Peran HTML dalam Web Development
+
 HTML (Hypertext Markup Language) adalah bahasa markup yang digunakan untuk membuat struktur dan mengatur konten sebuah halaman web. Pengertian dan peran HTML dalam pengembangan web sangatlah penting karena HTML merupakan tulang punggung dari sebuah situs web. Berikut adalah penjelasan lebih lanjut mengenai pengertian dan peran HTML dalam pengembangan web:
 
 ### Pengertian HTML:
